@@ -1,1 +1,1 @@
-s
+![Database Diagram](/doc/database/ERD.png)
