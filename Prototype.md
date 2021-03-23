@@ -1,7 +1,7 @@
 <p align="center"><strong><a href="https://xd.adobe.com/view/c6102a88-f562-4b5e-8998-c8fc14009859-9343/">INTERACTIVE PROTOTYPE</a></strong></p>
 
 ## Login & Register Pages
-![Login & Register](/prototype/images/LoginRegister.JPG)
+![Login & Register](/doc/prototype/images/LoginRegister.JPG)
 
 These are the login and register pages for the website. If a user has an account they can login using their username and password. Otherwise they can click at the bottom to register for a new account. On the register page, it is required that the user sign up with their email, a unique username, and password.
 
