@@ -1,10 +1,10 @@
 #### Login Page
-![Login Page](/doc/wireframe/login.png)
+![Login Page](https://github.com/Karrotts/notespace.io/raw/main/doc/wireframe/login.png)
 #### Home Page
-![Home Page](/doc/wireframe/home.png)
+![Home Page](https://github.com/Karrotts/notespace.io/raw/main//doc/wireframe/home.png)
 #### Notebook Edit Page
-![Notebook Edit](/doc/wireframe/edit.png)
+![Notebook Edit](https://github.com/Karrotts/notespace.io/raw/main/doc/wireframe/edit.png)
 #### Notebook View Page
-![Notebook View](/doc/wireframe/view.png)
+![Notebook View](https://github.com/Karrotts/notespace.io/raw/main/doc/wireframe/view.png)
 #### Discover Page
-![Discover Page](/doc/wireframe/discover.png)
+![Discover Page](https://github.com/Karrotts/notespace.io/raw/main/doc/wireframe/discover.png)
