@@ -1,5 +1,4 @@
 ## Requirements and Test Methods
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
 
 |ReqID|Requirement|test method|TestID|
 |---|---|--|---|
@@ -31,7 +30,6 @@
 |5.1.3|The system shall allow the user to save changes to the database.|test|16|
 
 ## Tests
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
 
 |testID|Req|Test proc|current|time|
 |---|---|---|---|---|
