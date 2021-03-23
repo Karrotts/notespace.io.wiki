@@ -1,1 +1,1 @@
-![Database Diagram](/doc/database/ERD.png)
+![Database Diagram](https://github.com/Karrotts/notespace.io/blob/main/doc/database/ERD.png)
