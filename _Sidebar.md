@@ -1,7 +1,7 @@
 ## Table Of Contents
 1. [Home](https://github.com/Karrotts/notespace.io/wiki/Home)
 2. [Concept](https://github.com/Karrotts/notespace.io/wiki/Concept)
-3. [Database Diagram](#database-diagram)
+3. [Database Diagram](https://github.com/Karrotts/notespace.io/wiki/Database-Diagram)
 4. [Draft Wireframe](#draft-wireframe)
 5. [Requirements](#requirements)
 6. [Test Methods](#requirements-and-test-methods)
