@@ -1,14 +1,10 @@
 ## User stories
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
-
 * As a student, I need website where I can view, store, and edit my markdown formatted notes, so that I can convienently access them from anywhere.
 * As a developer, I need to write documentation for a code project and be able to link my documentation together, so that other developers can view the documentation in a clear consise format.
 * As a life-long learner, I want a website where I can view other peoples notes, so that I can learn from other peoples experiences.
 
 
 ## Use Cases
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
-
 * Given a new user, when logging into the site, then ask the user to register for a new account.
 * Given a registered user and on the home page, when selecting new notebook, then display the new notebook window.
 * Given a registered user and on the home page, when selecting new note, then display the new note window.
@@ -19,12 +15,9 @@
 * Given a admin user, when logging into the site, they are brought to the manage users screen.
 
 ## Use-Case Diagram
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
-
 ![UML](/doc/requirements/uml.png)
 
 ## Individual Requirements
-[Back To Top](https://github.com/Karrotts/notespace.io#table-of-contents)
 
 1. The system shall provide a way to log into the site.
 	1. The system shall display a login screen to the user
