@@ -15,7 +15,7 @@
 * Given a admin user, when logging into the site, they are brought to the manage users screen.
 
 ## Use-Case Diagram
-![UML](/doc/requirements/uml.png)
+![UML](https://github.com/Karrotts/notespace.io/raw/main/doc/requirements/uml.png)
 
 ## Individual Requirements
 
