@@ -10,5 +10,6 @@ My minimal viable product was to get my projects notebook page functional so use
 
 On the details page I added an additional button to navigate back to the list page. For notebooks I created a create button at the top to insert a page immediately after the edit button. If there is more than one page, navigation buttons appear which allow you to navigate the pages in a notebook.
 
+![Burndown](https://github.com/Karrotts/notespace.io/blob/main/doc/sprint/3.PNG);
 
 Overall this sprint was a huge success compared to the last sprint. I completed everything I set out to accomplish during this sprint with little setbacks. I learned that when I define tasks as much as possible I can maintain and implement the features I originally set out to do. Moving forward I will continue to fully define my tasks so I can accomplish what I set out to accomplish each sprint.
